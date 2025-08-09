@@ -1,0 +1,51 @@
+@import './app.css';
+
+/* Admin-specific styles */
+.sidebar-link {
+    @apply flex items-center px-4 py-3 text-gray-700 rounded-lg hover:bg-blue-50 hover:text-blue-700 transition-all duration-200 font-medium;
+}
+
+.sidebar-link.active {
+    @apply bg-blue-50 text-blue-700;
+}
+
+.sidebar-link i {
+    @apply mr-3 w-5 text-center;
+}
+
+.sidebar-section {
+    @apply mt-8;
+}
+
+.sidebar-section-title {
+    @apply px-4 text-xs font-semibold text-gray-400 uppercase tracking-wide mb-3;
+}
+
+.stats-card {
+    @apply p-6 rounded-xl shadow-soft border border-gray-100 transition-all duration-200 hover:shadow-medium;
+}
+
+.admin-table {
+    @apply bg-white rounded-xl shadow-soft border border-gray-100 overflow-hidden;
+}
+
+.admin-table thead {
+    @apply bg-gray-50 border-b border-gray-200;
+}
+
+.admin-table th {
+    @apply px-6 py-4 text-left text-sm font-semibold text-gray-900;
+}
+
+.admin-table td {
+    @apply px-6 py-4 text-sm text-gray-900;
+}
+
+.admin-table tbody tr {
+    @apply border-b border-gray-100 hover:bg-gray-50 transition-colors;
+}
+
+/* Chart Styles */
+.chart-container {
+    @apply bg-white p-6 rounded-xl shadow-soft border border-gray-100;
+}
